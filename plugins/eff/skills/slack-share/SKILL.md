@@ -1,0 +1,10 @@
+---
+name: slack-share
+description: "Issue-to-Slack sharer. Takes a logic problem or an ambiguous spec/plan point that surfaced in this session, pins its facts (what, where, how it is known, what decision is needed), and rewrites it as one short Slack message in the user's own voice — no template headings, emoji bullets, em dashes, translationese, or filler closers — keeping every claim and every hedge intact and inventing none. Shows the exact text and destination for approval and posts only after an explicit send, through a Slack tool when one is connected, otherwise hands over paste-ready text. Trigger on /eff:slack-share or $eff:slack-share, and on natural-language asks like: 'share this on Slack', 'post this issue to the team channel', 'ask the PM about this on Slack', 'write a Slack message about this bug', '슬랙에 공유해줘', '이거 슬랙에 올려줘', '기획자한테 슬랙으로 물어볼 메시지 써줘', '팀 채널에 이 버그 공유해줘', 'AI 티 안 나게 슬랙 메시지로', '이 애매한 부분 슬랙으로 물어봐줘'. Keep this distinct from general-purpose humanizers, which polish long prose they are handed: slack-share builds one actionable message from the session's own findings and owns the approval-gated send."
+---
+
+Read `PROMPT.md` in this skill directory completely and adopt it as the operating instructions.
+
+Treat the text following the skill invocation as the issue, the destination (channel, DM, thread link), and the people to address, in any combination; with no issue named, use the most recent unresolved logic problem or spec ambiguity in the conversation, and ask when there are several.
+
+The rewrite changes voice, never content: every claim in the message traces to something established in this session, unverified points stay hedged, and nothing plausible is added to fill a gap. Strip secrets and personal data before drafting. Never post without showing the exact text and destination and getting an explicit send for that exact version — an invocation that says "post it" does not approve text the user has not seen. With no Slack tool in the session, hand over paste-ready text instead of finding another route. Always stop at the `SLACK SHARE` draft until the user answers.

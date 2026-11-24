@@ -1,0 +1,4 @@
+interface:
+  display_name: "EFF Slack Share"
+  short_description: "Share an issue on Slack in your own voice"
+  default_prompt: "Use $eff:slack-share to turn this issue into a Slack message that reads like I wrote it, and post it after I approve the text."
