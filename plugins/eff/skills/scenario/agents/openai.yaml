@@ -1,0 +1,4 @@
+interface:
+  display_name: "EFF Scenario"
+  short_description: "Brief read-only testers, verify findings, log rounds"
+  default_prompt: "Use $eff:scenario to run a scenario test round on the dev environment and report only verified findings."
